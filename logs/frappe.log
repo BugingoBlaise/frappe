@@ -1,0 +1,6 @@
+2026-01-07 09:20:59,597 ERROR frappe New Exception collected in error log
+Site: library.localhost
+Form Dict: {'doctype': 'Library member', 'name': 'LM00001', 'cmd': 'frappe.desk.form.load.getdoc'}
+2026-01-07 09:21:56,046 ERROR frappe New Exception collected in error log
+Site: library.localhost
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Library member","name":"new-library-member-uiqwotbdmq","__islocal":1,"__unsaved":1,"owner":"Administrator","first_name":"Mucyo","last_name":"Herve","email":"mucyoh32@mail.com","phone":"02389423412"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}

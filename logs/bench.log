@@ -1,0 +1,232 @@
+2026-01-05 13:18:16,758 DEBUG cd frappe-bench && uv venv env --seed --python python3
+2026-01-05 13:18:18,676 LOG Getting frappe
+2026-01-05 13:18:18,677 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2026-01-05 13:18:55,830 LOG Installing frappe
+2026-01-05 13:18:55,832 DEBUG cd /home/blaise/frappe-bench && uv pip install --quiet --upgrade -e /home/blaise/frappe-bench/apps/frappe  --python /home/blaise/frappe-bench/env/bin/python
+2026-01-05 13:19:03,425 DEBUG cd /home/blaise/frappe-bench/apps/frappe && yarn install --check-files
+2026-01-05 13:19:17,243 DEBUG cd frappe-bench && bench build
+2026-01-05 13:19:17,364 INFO /home/blaise/.local/bin/bench build
+2026-01-05 13:19:37,392 LOG setting up backups
+2026-01-05 13:19:37,409 LOG backups were set up
+2026-01-05 13:19:37,409 INFO Bench frappe-bench initialized
+2026-01-05 13:25:27,119 INFO /home/blaise/.local/bin/bench start
+2026-01-05 13:25:27,132 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-05 13:26:15,423 INFO /home/blaise/.local/bin/bench start
+2026-01-05 13:26:15,430 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-05 13:27:20,038 INFO /home/blaise/.local/bin/bench start
+2026-01-05 13:27:20,468 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 13:27:20,470 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 13:27:20,472 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 13:27:20,477 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 13:42:10,641 INFO /home/blaise/.local/bin/bench new-app library_management
+2026-01-05 13:42:10,651 LOG creating new app library_management
+2026-01-05 13:43:15,522 LOG Installing library_management
+2026-01-05 13:43:15,523 DEBUG cd /home/blaise/frappe-bench && uv pip install --quiet --upgrade -e /home/blaise/frappe-bench/apps/library_management  --python /home/blaise/frappe-bench/env/bin/python
+2026-01-05 13:43:16,784 DEBUG bench build --app library_management
+2026-01-05 13:43:16,928 INFO /home/blaise/.local/bin/bench build --app library_management
+2026-01-05 14:57:22,925 INFO /home/blaise/.local/bin/bench start
+2026-01-05 14:57:23,462 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 14:57:23,474 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 14:57:23,480 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 14:57:23,480 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 14:58:01,547 INFO /home/blaise/.local/bin/bench start
+2026-01-05 14:58:01,933 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 14:58:01,936 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 14:58:01,939 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 14:58:01,943 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 15:01:35,047 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:01:45,550 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:06:46,147 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:09:14,862 INFO /home/blaise/.local/bin/bench new-site library.localhost --db-root-username frappe --db-root-password frappe
+2026-01-05 15:11:17,365 INFO /home/blaise/.local/bin/bench start
+2026-01-05 15:11:17,811 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 15:11:17,811 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 15:11:17,819 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 15:11:17,821 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 15:30:29,140 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:31:11,659 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:32:37,934 INFO /home/blaise/.local/bin/bench new-site library.localhost --db-root-username frappe --db-root-password frappe
+2026-01-05 15:39:43,650 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:49:20,380 INFO /home/blaise/.local/bin/bench start
+2026-01-05 15:49:20,824 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 15:49:20,833 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 15:49:20,835 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 15:49:20,838 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 15:52:17,108 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 15:53:04,978 INFO /home/blaise/.local/bin/bench use library.localhost
+2026-01-05 15:53:48,553 INFO /home/blaise/.local/bin/bench --site library.localhost install library-management
+2026-01-05 15:53:48,560 WARNING /home/blaise/.local/bin/bench --site library.localhost install library-management executed with exit code 2
+2026-01-05 15:54:07,095 INFO /home/blaise/.local/bin/bench start
+2026-01-05 15:54:07,163 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-05 15:55:20,195 INFO /home/blaise/.local/bin/bench --site library.localhost install library-management
+2026-01-05 15:55:20,198 WARNING /home/blaise/.local/bin/bench --site library.localhost install library-management executed with exit code 2
+2026-01-05 15:56:06,250 INFO /home/blaise/.local/bin/bench --site library.localhost add-to-hosts
+2026-01-05 15:57:28,572 INFO /home/blaise/.local/bin/bench start
+2026-01-05 15:57:29,009 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 15:57:29,021 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 15:57:29,024 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 15:57:29,032 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 16:00:12,481 INFO /home/blaise/.local/bin/bench new-app library_management
+2026-01-05 16:00:12,491 LOG creating new app library_management
+2026-01-05 16:00:13,295 WARNING /home/blaise/.local/bin/bench new-app library_management executed with exit code 1
+2026-01-05 16:01:26,801 INFO /home/blaise/.local/bin/bench new-app library_management
+2026-01-05 16:01:26,806 LOG creating new app library_management
+2026-01-05 16:01:27,257 WARNING /home/blaise/.local/bin/bench new-app library_management executed with exit code 1
+2026-01-05 16:01:31,374 INFO /home/blaise/.local/bin/bench new-app library
+2026-01-05 16:01:31,378 LOG creating new app library
+2026-01-05 16:01:31,821 WARNING /home/blaise/.local/bin/bench new-app library executed with exit code 1
+2026-01-05 16:06:20,228 INFO /home/blaise/.local/bin/bench new-app library_management
+2026-01-05 16:06:20,233 LOG creating new app library_management
+2026-01-05 16:07:11,076 LOG Installing library_management
+2026-01-05 16:07:11,077 DEBUG cd /home/blaise/frappe-bench && uv pip install --quiet --upgrade -e /home/blaise/frappe-bench/apps/library_management  --python /home/blaise/frappe-bench/env/bin/python
+2026-01-05 16:07:12,514 DEBUG bench build --app library_management
+2026-01-05 16:07:12,679 INFO /home/blaise/.local/bin/bench build --app library_management
+2026-01-05 16:07:49,790 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 16:13:51,004 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 16:14:56,669 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 16:15:30,975 INFO /home/blaise/.local/bin/bench new-site library.localhost
+2026-01-05 16:16:39,919 INFO /home/blaise/.local/bin/bench new-site library.localhost --mariadb-root-username blaise --mariadb-root-password blaise
+2026-01-05 16:18:37,181 INFO /home/blaise/.local/bin/bench use library.localhost
+2026-01-05 16:18:44,032 INFO /home/blaise/.local/bin/bench start
+2026-01-05 16:18:44,072 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-05 16:19:42,756 INFO /home/blaise/.local/bin/bench start
+2026-01-05 16:19:43,198 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 16:19:43,200 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 16:19:43,206 INFO /home/blaise/.local/bin/bench worker
+2026-01-05 16:19:43,211 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 16:43:09,219 INFO /home/blaise/.local/bin/bench set-config -g developer_mode true
+2026-01-05 16:43:28,124 INFO /home/blaise/.local/bin/bench start
+2026-01-05 16:43:28,351 INFO /home/blaise/.local/bin/bench schedule
+2026-01-05 16:43:28,354 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-05 16:43:28,357 INFO /home/blaise/.local/bin/bench watch
+2026-01-05 16:43:28,359 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 10:16:57,606 INFO /home/blaise/.local/bin/bench start
+2026-01-06 10:16:57,622 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-06 10:17:32,403 INFO /home/blaise/.local/bin/bench start
+2026-01-06 10:17:32,910 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-06 10:17:32,919 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 10:17:32,919 INFO /home/blaise/.local/bin/bench schedule
+2026-01-06 10:17:32,922 INFO /home/blaise/.local/bin/bench watch
+2026-01-06 10:19:15,250 INFO /home/blaise/.local/bin/bench --site library.localhost mariadb
+2026-01-06 12:00:04,676 INFO /home/blaise/.local/bin/bench --verbose --site all backup
+2026-01-06 14:02:40,143 INFO /home/blaise/.local/bin/bench start
+2026-01-06 14:02:40,153 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-06 14:03:33,293 INFO /home/blaise/.local/bin/bench start
+2026-01-06 14:03:33,575 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-06 14:03:33,579 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 14:03:33,585 INFO /home/blaise/.local/bin/bench watch
+2026-01-06 14:03:33,586 INFO /home/blaise/.local/bin/bench schedule
+2026-01-06 15:10:21,595 INFO /home/blaise/.local/bin/bench use library.localhost
+2026-01-06 15:10:27,317 INFO /home/blaise/.local/bin/bench start
+2026-01-06 15:10:27,861 INFO /home/blaise/.local/bin/bench schedule
+2026-01-06 15:10:27,871 INFO /home/blaise/.local/bin/bench watch
+2026-01-06 15:10:27,878 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 15:10:27,887 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-06 15:25:32,186 INFO /home/blaise/.local/bin/bench start
+2026-01-06 15:25:32,634 INFO /home/blaise/.local/bin/bench watch
+2026-01-06 15:25:32,639 INFO /home/blaise/.local/bin/bench schedule
+2026-01-06 15:25:32,639 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-06 15:25:32,647 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 15:47:37,305 INFO /home/blaise/.local/bin/bench clear-cache
+2026-01-06 15:47:47,420 INFO /home/blaise/.local/bin/bench migrate
+2026-01-06 16:08:29,210 INFO /home/blaise/.local/bin/bench --site library.localhost console
+2026-01-06 16:42:28,246 INFO /home/blaise/.local/bin/bench clean-cache
+2026-01-06 16:43:02,400 INFO /home/blaise/.local/bin/bench clear-cache
+2026-01-06 16:43:52,793 INFO /home/blaise/.local/bin/bench clear-cache
+2026-01-06 16:44:01,689 INFO /home/blaise/.local/bin/bench migrate
+2026-01-06 16:44:36,924 INFO /home/blaise/.local/bin/bench start
+2026-01-06 16:44:37,443 INFO /home/blaise/.local/bin/bench schedule
+2026-01-06 16:44:37,451 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 16:44:37,460 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-06 16:44:37,471 INFO /home/blaise/.local/bin/bench watch
+2026-01-06 16:44:41,609 INFO /home/blaise/.local/bin/bench bench migrate
+2026-01-06 16:44:47,810 INFO /home/blaise/.local/bin/bench migrate
+2026-01-06 16:58:29,804 INFO /home/blaise/.local/bin/bench set-config -g server_script_enabled true
+2026-01-06 17:05:16,089 INFO /home/blaise/.local/bin/bench start
+2026-01-06 17:05:16,522 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-06 17:05:16,527 INFO /home/blaise/.local/bin/bench schedule
+2026-01-06 17:05:16,531 INFO /home/blaise/.local/bin/bench worker
+2026-01-06 17:05:16,534 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 08:56:45,779 INFO /home/blaise/.local/bin/bench start
+2026-01-07 08:56:45,796 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-07 09:05:24,305 INFO /home/blaise/.local/bin/bench start
+2026-01-07 09:05:24,811 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 09:05:24,811 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 09:05:24,815 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 09:05:24,819 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 12:00:02,358 INFO /home/blaise/.local/bin/bench --verbose --site all backup
+2026-01-07 12:44:16,536 INFO /home/blaise/.local/bin/bench restart
+2026-01-07 12:44:44,851 INFO /home/blaise/.local/bin/bench start
+2026-01-07 12:44:45,372 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 12:44:45,383 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 12:44:45,386 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 12:44:45,390 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 12:47:11,465 INFO /home/blaise/.local/bin/bench start
+2026-01-07 12:47:11,902 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 12:47:11,905 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 12:47:11,905 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 12:47:11,923 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 12:47:20,720 INFO /home/blaise/.local/bin/bench start
+2026-01-07 12:47:21,180 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 12:47:21,200 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 12:47:21,208 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 12:47:21,220 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 12:47:36,292 INFO /home/blaise/.local/bin/bench start
+2026-01-07 12:47:36,758 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 12:47:36,768 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 12:47:36,769 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 12:47:36,773 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 12:47:46,995 INFO /home/blaise/.local/bin/bench stop
+2026-01-07 12:48:21,878 INFO /home/blaise/.local/bin/bench start
+2026-01-07 12:48:22,328 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 12:48:22,330 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 12:48:22,334 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 12:48:22,367 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 13:02:37,759 INFO /home/blaise/.local/bin/bench new-module Library Management frappe
+2026-01-07 13:03:38,572 INFO /home/blaise/.local/bin/bench start
+2026-01-07 13:03:38,586 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-07 13:04:01,038 INFO /home/blaise/.local/bin/bench start
+2026-01-07 13:04:01,556 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 13:04:01,558 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 13:04:01,559 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 13:04:01,571 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 13:04:21,746 INFO /home/blaise/.local/bin/bench new-app library_management
+2026-01-07 13:04:21,753 LOG creating new app library_management
+2026-01-07 13:04:22,401 WARNING /home/blaise/.local/bin/bench new-app library_management executed with exit code 1
+2026-01-07 13:04:34,088 INFO /home/blaise/.local/bin/bench new-module Library Management library_management
+2026-01-07 13:05:22,103 INFO /home/blaise/.local/bin/bench new-module Library Management frappe
+2026-01-07 13:09:05,492 INFO /home/blaise/.local/bin/bench start
+2026-01-07 13:09:05,928 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 13:09:05,930 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 13:09:05,932 INFO /home/blaise/.local/bin/bench schedule
+2026-01-07 13:09:05,934 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 13:22:29,775 INFO /home/blaise/.local/bin/bench new-app library_management
+2026-01-07 13:22:29,787 LOG creating new app library_management
+2026-01-07 13:22:30,721 WARNING /home/blaise/.local/bin/bench new-app library_management executed with exit code 1
+2026-01-07 13:26:00,026 INFO /home/blaise/.local/bin/bench clear cache
+2026-01-07 13:26:06,781 INFO /home/blaise/.local/bin/bench clear-cache
+2026-01-07 13:26:15,755 INFO /home/blaise/.local/bin/bench clear-cache
+2026-01-07 13:26:32,265 INFO /home/blaise/.local/bin/bench clear-cache
+2026-01-07 13:26:49,874 INFO /home/blaise/.local/bin/bench migrate
+2026-01-07 13:26:59,476 INFO /home/blaise/.local/bin/bench start
+2026-01-07 13:27:00,006 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-07 13:27:00,013 INFO /home/blaise/.local/bin/bench worker
+2026-01-07 13:27:00,023 INFO /home/blaise/.local/bin/bench watch
+2026-01-07 13:27:00,033 INFO /home/blaise/.local/bin/bench schedule
+2026-01-09 15:56:48,589 INFO /home/blaise/.local/bin/bench start
+2026-01-09 15:56:48,608 WARNING /home/blaise/.local/bin/bench start executed with exit code 1
+2026-01-09 15:57:19,108 INFO /home/blaise/.local/bin/bench start
+2026-01-09 15:57:19,655 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-09 15:57:19,657 INFO /home/blaise/.local/bin/bench worker
+2026-01-09 15:57:19,664 INFO /home/blaise/.local/bin/bench watch
+2026-01-09 15:57:19,664 INFO /home/blaise/.local/bin/bench schedule
+2026-01-09 16:00:59,154 INFO /home/blaise/.local/bin/bench start
+2026-01-09 16:00:59,461 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-09 16:00:59,461 INFO /home/blaise/.local/bin/bench worker
+2026-01-09 16:00:59,464 INFO /home/blaise/.local/bin/bench watch
+2026-01-09 16:00:59,467 INFO /home/blaise/.local/bin/bench schedule
+2026-01-09 16:01:46,692 INFO /home/blaise/.local/bin/bench start
+2026-01-09 16:01:47,098 INFO /home/blaise/.local/bin/bench watch
+2026-01-09 16:01:47,104 INFO /home/blaise/.local/bin/bench serve --port 8000
+2026-01-09 16:01:47,106 INFO /home/blaise/.local/bin/bench worker
+2026-01-09 16:01:47,114 INFO /home/blaise/.local/bin/bench schedule
